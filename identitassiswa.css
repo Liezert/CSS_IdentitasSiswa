@@ -1,6 +1,6 @@
 body {
-    background: rgb(22, 57, 111);
-    color: #ffffff;
+    background: #F0F3F8;
+    color: black;
     font-family: 'Poppins', sans-serif;
     margin: 0;
     display: flex;
@@ -16,10 +16,34 @@ body {
     letter-spacing: 4px;
 }
 
+.navbar-horizontal {
+    background-color: #1F58A3;
+    border-radius: 5px;
+}
+
+.navbar-horizontal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar-horizontal a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration:none;
+    color: black;
+}
+
+.navbar-horizontal a:hover {
+    background-color:lightblue;
+    margin: 1px;
+    color: black;
+}
 
 .content {
-    background: rgba(255, 255, 255, 0.05);
-    padding: 30px;
+    background: #265EA9;
+    padding: 15px;
     margin-top: 20px;
     border-radius: 15px;
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -32,7 +56,7 @@ ul {
 
 li {
     padding: 10px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid gray;
 }
 
 .intro {
@@ -55,8 +79,22 @@ li {
     font-weight: 600;
 }
 
+.blue{
+    color: #6D8DAA;
+}
+.aqua{
+    color: aqua;
+}
+
+.navy{
+    color:navy;
+}
+.white{
+    color: white;
+}
+
 article {
-    background: rgba(241, 196, 15, 0.1);
+    background: white;
     padding: 10px;
     border-radius: 8px;
 }
